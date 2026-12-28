@@ -1,0 +1,4 @@
+interface:
+  display_name: "信息流审核混剪"
+  short_description: "自有素材预审、语义混剪与成片复审，批量制作千川信息流视频"
+  default_prompt: "使用 $ad-video-workflow，把我的素材做成3条千川信息流视频，先审核再混剪，最后复审。"
