@@ -1,15 +1,29 @@
-# ad-mix-editing-workbench
+# Ad Video Review and Editing
 
-English · [简体中文](README.md)
+[简体中文](README.md) · **English**
 
-**Local review and mixed-editing workflow for short video.**
+Review product claims alongside source footage before assembling an ad batch. Keep each render pending until a reviewer checks the finished cut.
 
-Review the Skill and launch instructions, then use a synthetic editing example.
+```mermaid
+flowchart LR
+  A["Clips and specs"] --> B["Claim review"] --> C["Assembly"] --> D["Final review"] --> E["Delivery"]
+```
 
-## Getting started
+## Quick start
 
-Check the Skill and runtime instructions before providing local media or a draft destination.
+Use an isolated Python 3 environment. Check local dependencies and prepare your footage and product specifications.
 
-## Project entry point
+```sh
+python3 -m pip install -r requirements-runtime.txt
+python3 skill/scripts/pipeline.py doctor
+```
 
-[打开工作台.command](%E6%89%93%E5%BC%80%E5%B7%A5%E4%BD%9C%E5%8F%B0.command)
+Open the project in a skill-aware client. Ask it to flag unsupported claims in the supplied materials and propose a 30-second vertical storyboard.
+
+## Usage notes
+
+Keep pending cuts separate from approved exports. Open any Jianying draft in the target editor to check compatibility. See the workflow notes for third-party terms. The full workflow expects two external skills listed in the instructions. Their `vendor/` directory is absent.
+
+## Files and resources
+
+[skill/SKILL.md](skill/SKILL.md) · [skill/scripts/pipeline.py](skill/scripts/pipeline.py) · [skill/scripts/export_draft.py](skill/scripts/export_draft.py) · [先看这里.md](%E5%85%88%E7%9C%8B%E8%BF%99%E9%87%8C.md)
