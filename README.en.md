@@ -1,6 +1,8 @@
 # Ad Video Review and Editing
 
-[简体中文](README.md) · **English**
+[简体中文](README.md) · **English** · [Project details](https://a279679426.github.io/en/ad-mix-editing-workbench.html)
+
+## How do I check product claims against source clips before editing an ad?
 
 Review product claims alongside source footage before assembling an ad batch. Keep each render pending until a reviewer checks the finished cut.
 
@@ -21,6 +23,8 @@ python3 skill/scripts/pipeline.py doctor
 Open the project in a skill-aware client. Ask it to flag unsupported claims in the supplied materials and propose a 30-second vertical storyboard.
 
 ## Usage notes
+
+The environment check reported a missing transcription model.
 
 Keep pending cuts separate from approved exports. Open any Jianying draft in the target editor to check compatibility. See the workflow notes for third-party terms. The full workflow expects two external skills listed in the instructions. Their `vendor/` directory is absent.
 
